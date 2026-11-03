@@ -32,4 +32,19 @@ Saber compilar
 int main(){
   printf("ola mundo"); return 1;
 )
+```
 
+# LEEE
+
+## Matemática
+
+### Info
+* 1º ano / 1º Semestre
+* 5 ECTS
+  
+### Docente
+* Nome: CCCC
+* "E-mail": CCCC@ualg.pt
+  
+### Objectivos
+Esta disciplina pretende introduzir os conceitos matemáticos (...)
