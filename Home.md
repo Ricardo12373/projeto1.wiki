@@ -1,5 +1,9 @@
 # A sintaxe básica do Markdown
 
+[Ir para a página extra](extra)
+
+[listas](#listas) | [Imagens](#imagens) | [Código](#bloco-de-código)
+
 ## Parágrafos
 
 Acima está um cabeçalho de nivel 2.
@@ -42,7 +46,7 @@ _texto em itálico_ entre _ OU entre *asterico* (*)
 __texto em negrito__ entre dois __ OU dois **asteriscos**
 
 
-texto ``monoespaçado`` (`print("ola mundo"))`) entre UM ou DOIS acentos graves
+texto ``monoespaçado`` (`print(("ola mundo"))`) entre UM ou DOIS acentos graves
 
 texto ~~rasurado~~ entre dois tils ~~
 
